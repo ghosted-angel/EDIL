@@ -43,7 +43,7 @@ The **Student Management System** is a Java-based web application designed for m
 
 #### 1. Clone the project
 
-`git clone https://github.com/ucl-comp0010-2024/G-24java.git`
+`git clone https://github.com/ghosted-angel/EDIL.git`
 
 #### 2. Navigate to the backend directory
 
